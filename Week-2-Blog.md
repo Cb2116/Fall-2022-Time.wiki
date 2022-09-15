@@ -11,3 +11,6 @@ They are able to regulate their circadian rhythm in response to the blue-light e
 # Sundial
 
 Since it was hard to find a young sunflower, I replaced it with a fake one. I chose the roof of my apartment (`Latitude: 40.687168` `Longitude: -73.978317`) as the measurement data to make the sundial. The head of the sunflower is bent at an angle of nearly 40°, which is close to the latitude here. The sunflower's shadow will move along the base as the sun moves. Every hour, I make a mark in the shadow on the edge of the base to record the time.
+
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%202/001.jpeg)
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%202/002.jpeg)
