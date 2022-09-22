@@ -1,9 +1,17 @@
 ![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/003.jpg)
 This project is called homesick. Due to the pandemic, going home has become a difficult thing for us studying abroad.
 
-The second hand represents the pandemic, the minute hand represents the child, and the hour hand represents the family.
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/Pandemic.GIF)
+The second hand represents the pandemic.
 
-The pandemic will move around the dial (animation). When it encounters the child, it will take the child forward by one frame (animation). The family will hug the child when they meet (animation).
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/Kid.GIF)
+The minute hand represents the child.
+
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/Daddy.GIF)
+The hour hand represents the family.
+
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/Hug.GIF)
+The pandemic will move around the dial. When it encounters the child, it will take the child forward by one frame. The family will hug the child when they meet.
 
 In this project, I used C4D. The reason I choose C4D is that the 3D model will have a richer image selection and better modification of the motion.
 
