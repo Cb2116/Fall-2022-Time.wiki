@@ -4,6 +4,6 @@ The second hand represents the pandemic, the minute hand represents the child, a
 
 The pandemic will move around the dial (animation). When it encounters the child, it will take the child forward by one frame (animation). The family will hug the child when they meet (animation).
 
-In this project, I used C4D. The reason I choose C4D is because the 3D model will have a richer image selection and better modification of the motion.
+In this project, I used C4D. The reason I choose C4D is that the 3D model will have a richer image selection and better modification of the motion.
 
-I plan to use C4D to generate a 24-hour video in the end, and then make a real watch face with an embedded LED screen to play the video to truly restore a digital clock.
+I plan to use C4D to generate a 24-hour video in the end, and then make a real clock face with an embedded LED screen to play the video to truly restore a digital clock.
