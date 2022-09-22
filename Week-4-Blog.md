@@ -1,4 +1,4 @@
-`This project is called homesick. Due to the pandemic, going home has become a difficult thing for us studying abroad.`
+`This project is called homesickness. Due to the pandemic, going home has become a difficult thing for us studying abroad.`
 
 ![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/003.jpg)
 
