@@ -1,3 +1,4 @@
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/003.jpg)
 This project is called homesick. Due to the pandemic, going home has become a difficult thing for us studying abroad.
 
 The second hand represents the pandemic, the minute hand represents the child, and the hour hand represents the family.
