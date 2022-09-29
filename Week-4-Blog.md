@@ -1,4 +1,4 @@
-I used the model [The Creation of Adam](https://sketchfab.com/3d-models/the-creation-of-adam-4d1727c7b83e4e6284bbadb63dbb537e) by [Loïc Norgeot](https://sketchfab.com/norgeotloic) as the background decoration for my clock. This 30-second video shows the clock from 11:59:45 to 12:00:15. Family and children meet and hug at 12:00. Maybe I'll continue working on it in the mid-term project and eventually generate a 24-hour video that becomes a real clock!
+I used the model [The Creation of Adam](https://sketchfab.com/3d-models/the-creation-of-adam-4d1727c7b83e4e6284bbadb63dbb537e) by [Loïc Norgeot](https://sketchfab.com/norgeotloic) as the background decoration for my clock. I created an animation, which is 30 frames/s. And I generated this 30-second video showing the clock from 11:59:45 to 12:00:15. Family and children meet and hug at 12:00. Maybe I'll continue working on it in the mid-term project and eventually generate a 24-hour video that becomes a real clock!
 
 ![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/%E6%88%AA%E5%B1%8F2022-09-28%2022.56.53.png)
 
