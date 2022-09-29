@@ -1,0 +1,3 @@
+I used the model The Creation of Adam (https://sketchfab.com/3d-models/the-creation-of-adam-4d1727c7b83e4e6284bbadb63dbb537e) by Loïc Norgeot as the background for my clock. You may understand it as 1. Inspired by Michelangelo's Creation of Adam, although the two fingers are very close, they never touch. It's like family and children on the clock are hard to touch each other. 2. The current epidemic situation is under control.
+
+This 30-second video shows the clock from 11:59:45 to 12:00:15. Family and children meet and hug at 12:00. Maybe I'll continue working on it in one of the projects and eventually generate a 24 hour video that becomes a real clock!
