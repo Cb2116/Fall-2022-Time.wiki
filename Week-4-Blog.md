@@ -6,10 +6,8 @@ You may understand it as 1. Inspired by Michelangelo's [Creation of Adam](https:
 
 ![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/2560px-'Adam's_Creation_Sistine_Chapel_ceiling'_by_Michelangelo_JBU33cut.jpeg)
 
-![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/009_0150.jpg)
+![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/003_0225.jpg)
 
 2. The current situation of the epidemic is being controlled by someone.
-
-![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/006_0043.jpg)
 
 ![](https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/008_0030.jpg)
