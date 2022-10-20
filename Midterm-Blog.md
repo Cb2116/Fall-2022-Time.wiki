@@ -8,7 +8,7 @@ It was inspired by Michelangelo's [Creation of Adam](https://en.wikipedia.org/wi
 
 <a href="https://drive.google.com/file/d/1DEDC_clDL_rV-EhiMEySBPUWznnKH1V8/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2022-Time/blob/main/Week%204/003_0225.jpg"></a>
 
-I planned to use ITP's Pepper's Ghost holographic projection machine to project my clock onto it (since the background is all black, I think it would be appropriate).
+I planned to use ITP's Pepper's Ghost holographic projector machine to display my clock onto it (since the background is all black, I think it would be appropriate).
 
 But I tried and found that it was not as easy as it seemed, so it didn't work. I also emailed the machine's owner Patrick, but haven't gotten any response so far.
 
