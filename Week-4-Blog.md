@@ -15,3 +15,5 @@ But I tried and found that it was not as easy as it seemed, so it didn't work. I
 ![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%205/Pepper%E2%80%99s%20Ghost.png)
 
 If I continue to make this clock next, then I plan to make a DIY holographic projector, with four sides, to show this clock more three-dimensionally!
+
+<a href="https://www.youtube.com/watch?v=0RBgI9tyKi0"><img src="https://github.com/Cb2116/Fall-2022-Time/blob/main/Midterm/%E6%88%AA%E5%B1%8F2022-10-20%2012.07.42.png"></a>
